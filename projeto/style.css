@@ -1,0 +1,59 @@
+.title{
+     background-color: #722F37;
+  color: white;
+  text-align: center;
+  padding: 1px;
+  border: #222;
+border-radius: 100px;}
+
+body{
+    background-color:#222;
+}
+.cn{
+    position: relative;
+    border-radius:10px ;
+    left: 210px;
+}
+
+.pz{
+    position: relative;
+    border-radius: 10px;
+    height: 500px;
+    margin-right: 20px;
+    margin-left:10px ;
+    left: 200px;
+    
+}
+.l1{
+height: 10px;
+
+}
+H2{
+    color: white;
+}
+.rodape{
+    
+    padding: 100px 0;
+    background-color: #722F37;
+    bottom: 0;
+
+}
+button{
+    border: none;
+  background-color: transparent;
+  color: black;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.what{
+    position: relative;
+    left:600px;
+    top:-50px ;
+    height: 10px;
+}
+.inst{
+    position: relative;
+    top: 20px;
+    left:705px;
+}
